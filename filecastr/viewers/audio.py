@@ -228,7 +228,7 @@ class AudioViewer(Gtk.Box):
         vol_box.append(self._mute_btn)
 
         self._vol_adjustment = Gtk.Adjustment(
-            value=1.0, lower=0.0, upper=5.0, step_increment=0.1, page_increment=0.25
+            value=1.0, lower=0.0, upper=10.0, step_increment=0.1, page_increment=0.5
         )
         self._vol_scale = Gtk.Scale(
             orientation=Gtk.Orientation.HORIZONTAL,
@@ -242,7 +242,7 @@ class AudioViewer(Gtk.Box):
         self._vol_label = Gtk.Label(label="100%")
         self._vol_label.add_css_class("numeric")
         self._vol_label.add_css_class("caption")
-        self._vol_label.set_width_chars(5)
+        self._vol_label.set_width_chars(6)
         vol_box.append(self._vol_label)
 
         center.append(vol_box)

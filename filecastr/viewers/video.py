@@ -169,7 +169,7 @@ class VideoViewer(Gtk.Box):
         bar.append(self._mute_btn)
 
         self._vol_adjustment = Gtk.Adjustment(
-            value=1.0, lower=0.0, upper=5.0, step_increment=0.1, page_increment=0.25
+            value=1.0, lower=0.0, upper=10.0, step_increment=0.1, page_increment=0.5
         )
         self._vol_scale = Gtk.Scale(
             orientation=Gtk.Orientation.HORIZONTAL,

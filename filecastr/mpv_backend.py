@@ -140,7 +140,7 @@ class MpvPlayer:
         self._set_option("keep-open", "yes")
         self._set_option("keep-open-pause", "yes")
         self._set_option("loop-file", "no")
-        self._set_option("volume-max", "500")
+        self._set_option("volume-max", "1000")
         self._set_option("audio-display", "no")
         self._set_option("terminal", "no")
         self._set_option("input-default-bindings", "no")
@@ -275,7 +275,7 @@ class MpvPlayer:
         return self.get_property_bool("eof-reached", default=False)
 
     def set_volume(self, percent: float) -> None:
-        self.set_property_double("volume", max(0.0, min(500.0, percent)))
+        self.set_property_double("volume", max(0.0, min(1000.0, percent)))
 
     def set_mute(self, muted: bool) -> None:
         self.set_property_bool("mute", muted)
